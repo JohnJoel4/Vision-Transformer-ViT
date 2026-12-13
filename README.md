@@ -1,3 +1,13 @@
+---
+title: Vision Transformer (ViT)
+emoji: 🔎
+colorFrom: blue
+colorTo: indigo
+sdk: gradio
+app_file: app.py
+pinned: false
+---
+
 # Vision Transformer (ViT)
 
 [![Open in Google Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/JohnJoel4/Vision-Transformer-ViT/blob/main/notebooks/experiment.ipynb)
