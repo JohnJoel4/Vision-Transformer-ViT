@@ -1,6 +1,6 @@
 # Vision Transformer (ViT)
 
-[![Open in Google Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/JohnJoel4/Vision-Transformer-ViT/blob/main/notebooks/experiment.ipynb)
+[![Open in Google Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/JohnJoel4/Vision-Transformer-ViT/blob/main/notebooks/VisionTransformer_Experiment.ipynb)
 
 ## Overview
 
@@ -9,7 +9,7 @@ Splits an image into patches and uses a transformer encoder to predict an ImageN
 - **Task:** Transformer-based image classification
 - **Pretrained checkpoint:** `google/vit-base-patch16-224`
 - **Training:** This project uses existing pretrained weights for inference. It does not train or fine-tune the model.
-- **Experiment notebook:** [Open in Google Colab](https://colab.research.google.com/github/JohnJoel4/Vision-Transformer-ViT/blob/main/notebooks/experiment.ipynb)
+- **Experiment notebook:** [Open in Google Colab](https://colab.research.google.com/github/JohnJoel4/Vision-Transformer-ViT/blob/main/notebooks/VisionTransformer_Experiment.ipynb)
 
 ## Run the experiment
 
