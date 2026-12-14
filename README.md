@@ -25,6 +25,22 @@ Splits an image into patches and uses a transformer encoder to predict an ImageN
 - How long does inference take in your runtime?
 - What are its failure cases and practical limitations?
 
+## Preliminary three-model comparison (one shared image)
+
+The following author-recorded outputs come from the same golden-retriever sample image run through three pretrained ImageNet classifiers.
+
+| Rank | ResNet-50 | Score | MobileNetV2 | Score | Vision Transformer | Score |
+|---:|---|---:|---|---:|---|---:|
+| 1 | Golden retriever | 44.347% | Golden retriever | 37.279% | Golden retriever | 85.264% |
+| 2 | Flat-coated retriever | 1.716% | Labrador retriever | 5.398% | Labrador retriever | 12.840% |
+| 3 | Tennis ball | 0.979% | Saluki | 3.668% | Tennis ball | 0.297% |
+| 4 | Labrador retriever | 0.677% | Cocker spaniel | 1.693% | Flat-coated retriever | 0.155% |
+| 5 | Irish setter | 0.552% | Irish setter | 1.669% | Sussex spaniel | 0.094% |
+
+All three models ranked **golden retriever** first for this sample. ViT assigned the golden-retriever class a score of 85.264% in this run: 40.917 percentage points above ResNet-50 and 47.985 points above MobileNetV2.
+
+**Interpretation:** These are softmax scores for one image, not measured accuracy or calibrated probabilities. Scores from different architectures are not necessarily directly comparable as confidence measures. This single example does not establish which model is more accurate overall. A larger labeled test set is needed for top-1/top-5 accuracy, and controlled repeated runs are needed for latency comparisons.
+
 ## Limitations
 
 This checkpoint is trained for ImageNet-1K classification and expects natural images close to its training distribution.
@@ -35,4 +51,4 @@ The notebook downloads the pretrained checkpoint from its upstream model reposit
 
 ## Project status
 
-The notebook and inference workflow are published for experimentation. Runtime results and evaluation findings will be added after the notebook has been executed and its outputs have been checked.
+The notebook contains a reproducible pretrained-inference workflow. A preliminary, author-recorded single-image comparison is documented below; broader accuracy and performance benchmarks remain future work.
